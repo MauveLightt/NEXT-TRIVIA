@@ -1,0 +1,112 @@
+/* Contenedor de las opciones */
+.opciones-contenedor {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap; 
+}
+
+/* Estilo para los botones de texto clásicos */
+.opcion-texto {
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: 2px solid #555;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.opcion-texto:hover {
+  background-color: #555;
+}
+
+/* Estilo para las CARTAS DE IMÁGENES */
+.opcion-imagen {
+  background: #1a1a1a; /* Fondo oscuro detrás de la imagen */
+  border: 2px solid #b8860b; 
+  border-radius: 6px; 
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.5); 
+  display: flex;
+  flex-direction: column; /* Apila la imagen y el texto */
+  align-items: center;
+  overflow: hidden;
+}
+
+.opcion-imagen img {
+  display: block;
+  width: 160px;  
+  height: 90px;  
+  object-fit: cover; 
+}
+
+/* El nombre del héroe debajo de la imagen */
+.nombre-heroe {
+  display: block;
+  width: 100%;
+  padding: 8px 0;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+  border-top: 1px solid #b8860b;
+}
+
+.opcion-imagen:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.8);
+  border-color: #ffd700; 
+}
+
+/* --- ESTILOS PARA EL MENÚ RETRO TESTER --- */
+.btn-tester {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff4500;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  z-index: 101;
+}
+
+.menu-niveles-overlay {
+  position: absolute;
+  top: 50px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 20px;
+  border: 2px solid #fff;
+  z-index: 100;
+  color: white;
+  border-radius: 8px;
+}
+
+.grilla-niveles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.grilla-niveles button {
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #333;
+  color: #fff;
+  border: 1px solid #777;
+}
+
+.grilla-niveles button:hover {
+  background: #555;
+}
