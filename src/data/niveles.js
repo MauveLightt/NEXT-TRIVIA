@@ -8,10 +8,10 @@ export const niveles = [
     pregunta: "¿Qué sucederá ahora?",
     tipoOpcion: "texto",
     opciones: [
-      "Roba el hook y se aprovecha del riky.",
-      "El pudge se lo muerde y muere.",
+      "Roba el hook y mata al riky.",
+      "El pudge  lo muerde y muere.",
       "EL ricky silencia y sobrevive.",
-      "El rubick se baja a ambos."
+      "El rubick hace un doble kill."
     ],
     correcta: 0,
     info: "Counter-initiate legendario"
